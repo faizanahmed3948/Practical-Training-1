@@ -16,6 +16,38 @@ University of Sharjah — Summer Semester, Academic Year 2025–2026
 
 ---
 
+## The short version
+
+I started with a circuit board that wouldn't show a picture. I finished with two web apps that a company uses every day.
+
+| 240 hours | 2 live apps | 1 label printer | 1 barcode scanner |
+|:---:|:---:|:---:|:---:|
+| on site in Dubai | built from scratch | printing from the browser | reading every box |
+
+<p align="center">
+  <img src="images/certificate-desk-preview.jpg" width="410" alt="The certificate app with its live preview"/>
+  <img src="images/zajil-dashboard.png" width="410" alt="The inventory dashboard with live totals and recent activity"/>
+</p>
+<p align="center"><i>Left: recycling certificates that fill in as you type. Right: every box in the warehouse, live.</i></p>
+
+### Seven bugs, seven lessons
+
+Something broke every single week. This is what was really wrong each time:
+
+| Week | What I saw | What it really was |
+|:---:|---|---|
+| 1 | A new Jetson Nano with a blank screen | The HDMI cable was plugged in too early |
+| 2 | Certificates that never arrived by email | The pictures were too big to send |
+| 3 | Scanned barcodes that matched nothing | Records were saved under names, not barcodes |
+| 4 | The same label printed twice | A loop that counted wrong |
+| 5 | Monthly totals that didn't add up | A 4-hour time zone difference |
+| 6 | Labels cut in half on big print runs | Boxes with a fixed height on A4 paper |
+| 7 | A label printer that ignored me | The browser was sending it an ordinary page, not a label |
+
+The full story of each one is in the [weekly log](#weekly-training-log).
+
+---
+
 ## Trainee Information
 
 | Field | Details |
@@ -31,6 +63,7 @@ University of Sharjah — Summer Semester, Academic Year 2025–2026
 
 ## Table of Contents
 
+- [The short version](#the-short-version)
 - [Executive Summary](#executive-summary)
 - [Organization Overview](#organization-overview)
 - [Role & Program Alignment](#role--program-alignment)
@@ -87,7 +120,18 @@ Green Spring Recycling LLC specializes in responsible collection, processing, an
 
 **Total: 240 / 240 hours completed, 08 June – 26 July 2026.**
 
+```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2E7D32"}}}}%%
+xychart-beta
+    title "Hours worked each week"
+    x-axis ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7"]
+    y-axis "Hours" 0 --> 50
+    bar [32, 28, 26, 48, 48, 36, 22]
+```
+
 ### Week 1 — Hardware Bring-Up
+
+*The board with a blank screen.*
 
 <p align="center">
   <img src="images/jetson-nano-unboxing.jpg" width="380" alt="NVIDIA Jetson Nano Developer Kit unboxed"/>
@@ -102,6 +146,8 @@ Received and documented the NVIDIA Jetson Nano Developer Kit and OAK-D stereo de
 
 ### Week 2 — Certificate Management System
 
+*The emails that never arrived.*
+
 <p align="center">
   <img src="images/certificate-system-login.jpg" width="380" alt="Certificate System login page"/>
   <img src="images/certificate-desk-preview.jpg" width="380" alt="Certificate Desk with live preview"/>
@@ -115,6 +161,8 @@ Built the full front-end in HTML/CSS/JavaScript with the company's complete bran
 
 ### Week 3 — Zajil Fiber Glass Foundation
 
+*Teaching a browser to scan.*
+
 <p align="center">
   <img src="images/zajil-signup.png" width="380" alt="Zajil Fiber Glass sign-up page"/>
 </p>
@@ -126,6 +174,8 @@ Designed the Firestore schema (`users`, `boxes`, `orders` collections), implemen
 > **Solution:** Switched lookups to query a dedicated barcode field on every document.
 
 ### Week 4 — Orders, Stickers & Revenue
+
+*One order in, every label out.*
 
 <p align="center">
   <img src="images/zajil-orders.jpg" width="380" alt="Zajil Fiber Glass Orders page"/>
@@ -143,6 +193,8 @@ Implemented the Orders module (multi-platform: Noon, Talabat, Deliveroo, Careem 
 
 ### Week 5 — Analytics & Dashboard
 
+*The case of the missing boxes.*
+
 <p align="center">
   <img src="images/zajil-analytics.png" width="380" alt="Zajil Fiber Glass Analytics dashboard"/>
   <img src="images/zajil-dashboard.png" width="380" alt="Zajil Fiber Glass Dashboard home page"/>
@@ -156,6 +208,8 @@ Built the Analytics dashboard (KPI cards, inventory breakdown donut, boxes-by-cl
 
 ### Week 6 — Progressive Web App
 
+*A website that installs like an app.*
+
 <p align="center">
   <img src="images/netlify-deployment.png" width="600" alt="Netlify deployment confirmation for zajilfiber.netlify.app"/>
 </p>
@@ -167,6 +221,8 @@ Added a Web App Manifest and a Service Worker (Cache API) for offline use and mo
 > **Solution:** Rebuilt the print stylesheet with CSS Grid auto-fill and `@page` margin rules.
 
 ### Week 7 — Hardware Integration & Final Delivery
+
+*The printer that wouldn't listen.*
 
 <p align="center">
   <img src="images/zebra-printer-scanner.jpg" width="500" alt="Zebra ZP450 thermal printer and USB barcode scanner"/>
@@ -235,6 +291,10 @@ The complete written report — with the full weekly log, tools/technologies tab
 📄 [`Practical_Training_Report_Redacted.pdf`](./Practical_Training_Report_Redacted.pdf)
 
 > **Note:** this version leaves out the supervisor-signed weekly hour-verification sheets, the handwritten-signature declaration page and the supervisor's email address, because they contain personal contact information. All technical content, figures and the completion certificate are unchanged.
+
+## See more
+
+[My portfolio](https://faizanahmed3948.github.io/my_portfolio/) has this work and my other projects.
 
 ## References
 
