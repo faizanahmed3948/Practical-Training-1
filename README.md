@@ -56,7 +56,7 @@ Two fully deployed, production web applications were designed and built from scr
 
 2. **Zajil Fiber Glass Inventory & Order Management Platform** ([zajilfiber.netlify.app](https://zajilfiber.netlify.app)) — the larger system, providing real-time inventory tracking (Firebase Firestore), role-based authentication, order management for delivery clients (Noon, Talabat, Deliveroo, Careem), automatic barcode/QR label generation, payment and revenue tracking with CSV export, a multi-chart analytics dashboard, an audit history log, a billing/invoice module, and a full Progressive Web App layer for mobile install and offline use. In the final week, it gained a responsive mobile UI and hardware integration with a **Zebra ZP450 thermal label printer** and a **USB barcode scanner** — a complete hardware-integrated order management workflow.
 
-The training also included **NVIDIA Jetson Nano** and **OAK-D camera** hardware documentation for a planned AI-powered e-waste sorting system — later carried forward as the [Senior Design Project](https://github.com/faizanahmed3948) (EBDDS).
+The training also included **NVIDIA Jetson Nano** and **OAK-D camera** hardware documentation for a planned AI-powered e-waste sorting system — later carried forward as my Senior Design Project (BatteryNet, first called EBDDS).
 
 Work throughout applied and strengthened knowledge from **1502316 Software Engineering**, **1502338 Computer Communications and Networks**, **1502431 Database Systems**, and **0402231 Computer Organization and Architecture**.
 
@@ -234,7 +234,7 @@ The complete written report — with the full weekly log, tools/technologies tab
 
 📄 [`Practical_Training_Report_Redacted.pdf`](./Practical_Training_Report_Redacted.pdf)
 
-> **Note:** this version omits the supervisor-signed weekly hour-verification sheets and the handwritten-signature declaration page from the original submission, since those contain personal contact information not meant for public distribution. All technical content, figures, and the completion certificate are unchanged.
+> **Note:** this version leaves out the supervisor-signed weekly hour-verification sheets, the handwritten-signature declaration page and the supervisor's email address, because they contain personal contact information. All technical content, figures and the completion certificate are unchanged.
 
 ## References
 
